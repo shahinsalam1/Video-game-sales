@@ -1,0 +1,6 @@
+dash>=2.17
+plotly>=5.22
+pandas>=2.0
+numpy
+openpyxl
+pyinstaller>=6.0
